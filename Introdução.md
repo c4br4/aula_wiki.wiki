@@ -5,6 +5,7 @@ O sistema a ser construído tem como objetivo melhorar a forma como o sistema é
 requisitos funcionais
 
 | Código| Requisito|
+| ----------- | ----------- |
 | RF01| Title |
 | RF02| Text |
 | RF03| Text |
