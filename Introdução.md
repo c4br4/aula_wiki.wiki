@@ -24,7 +24,7 @@ O sistema a ser construído tem como objetivo melhorar a forma como o sistema é
 
 
 
-## Requisitos não funcionais
+## Requisitos de DE Negócio
 
 | Código| Requisito| Descrição|
 | ----------- | ----------- | ----------- |
