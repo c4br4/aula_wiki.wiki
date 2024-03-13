@@ -21,3 +21,12 @@ O sistema a ser construído tem como objetivo melhorar a forma como o sistema é
 | ----------- | ----------- |
 | SGBD| MySQL, versão 8.0 ou superior.|
 | Linguagem de programação| Linguagem Java.|
+
+
+
+## Requisitos não funcionais
+
+| Código| Requisito| Descrição|
+| ----------- | ----------- | ----------- |
+| RN01| Manutenção única|A manutenção de um avião pode ser realizada somente por uma equipe de cada vez. |
+| RN02| Carga máxima|Os aviões de carga somente realizarão os voos quando possuírem a quantidade de carga para transporte igual a sua carga máxima. |
