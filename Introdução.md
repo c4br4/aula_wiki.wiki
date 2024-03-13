@@ -4,10 +4,7 @@ O sistema a ser construído tem como objetivo melhorar a forma como o sistema é
 
 requisitos funcionais
 
-| Syntax | Description | Propiedade |
-| RF01 | O sistema deve permitir o cadastro de aviões.|  |(X) Essencial (   ) Desejável (   ) Opcional |
-| RF02 | O sistema deve permitir o cadastro de voos. | | (X) Essencial (   ) Desejável (   ) Opcional |
-| RF03 | O sistema deve permitir o cadastro de fabricante. | | (X) Essencial (   ) Desejável (   ) Opciona |
-| RF04 | O sistema deve permitir o cadastro de manutenção. | | (X) Essencial (   ) Desejável (   ) Opciona |
-| RF05 | O sistema deve permitir a listagem de aviões | |(X) Essencial (   ) Desejável (   ) Opciona |
-| RF06 | O sistema deve permitir a listagem de voos. | | (X) Essencial (   ) Desejável (   ) Opciona |
+| Syntax | Description |
+| ----------- | ----------- |
+| Header | Title |
+| Paragraph | Text |
