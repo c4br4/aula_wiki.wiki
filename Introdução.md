@@ -19,5 +19,5 @@ O sistema a ser construído tem como objetivo melhorar a forma como o sistema é
 
 | Requisitos| Descrição|
 | ----------- | ----------- |
-| SGBD| Title | MySQL, versão 8.0 ou superior.| 
+| SGBD| MySQL, versão 8.0 ou superior.|
 | Linguagem de programação| Linguagem Java.|
