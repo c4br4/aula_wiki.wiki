@@ -6,8 +6,8 @@ requisitos funcionais
 
 | Código| Requisito| novo |
 | ----------- | ----------- |  ---------- | 
-| RF01| Title |
-| RF02| Text |
+| RF01| O sistema deve permitir o cadastro de aviões|
+| RF02| O sistema deve permitir o cadastro de voos.|
 | RF03| Text |
 | RF04| Text |
 | RF05| Text |
