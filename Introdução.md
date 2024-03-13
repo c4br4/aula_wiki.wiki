@@ -2,7 +2,7 @@ O objetivo desta especificação é definir com clareza e precisão as funcional
 O sistema a ser construído tem como objetivo melhorar a forma como o sistema é operado atualmente e aumentar a quantidade de benefícios obtidos com ele. Desta forma, o sistema visa controlar todas as operações desenvolvidas pela transportadora de modo a controlar registros de aviões como datas e horários de voos, cargas suportadas, fabricantes, manutenções; dados sobre empregados e equipes de manutenções; e informações sobre pilotos e modelos de aviões autorizados e dentre outros serviços e regras de negócio necessários da GoAir.
 
 
-requisitos funcionais
+## requisitos funcionais
 
 | Código| Requisito| **Prioridade**|
 | ----------- | ----------- |  ---------- | 
@@ -11,3 +11,13 @@ requisitos funcionais
 | RF03| O sistema deve permitir o cadastro de fabricante.|  (X) Essencial (   ) Desejável (   ) Opcional|
 | RF04| O sistema deve permitir o cadastro de manutenção.| (X) Essencial (   ) Desejável (   ) Opcional |
 | RF05| O sistema deve permitir a listagem de aviões|(X) Essencial (   ) Desejável (   ) Opcional  |
+
+
+
+## Requisitos não funcionais
+
+
+| Requisitos| Descrição|
+| ----------- | ----------- |
+| SGBD| Title | MySQL, versão 8.0 ou superior.| 
+| Linguagem de programação| Linguagem Java.|
