@@ -4,7 +4,7 @@ O sistema a ser construído tem como objetivo melhorar a forma como o sistema é
 
 requisitos funcionais
 
-| Código| Requisito| novo |
+| Código| Requisito| **Prioridade**|
 | ----------- | ----------- |  ---------- | 
 | RF01| O sistema deve permitir o cadastro de aviões| (X) Essencial (   ) Desejável (   ) Opcional |
 | RF02| O sistema deve permitir o cadastro de voos.|(X) Essencial (   ) Desejável (   ) Opcional  |
